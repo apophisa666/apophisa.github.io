@@ -1,0 +1,20 @@
+{
+  "name": "apophisa666.github.io",
+  "version": "1.0.0",
+  "description": "Dagmar C. - Personal Website",
+  "homepage": "https://github.com/apophisa666/apophisa666.github.io#readme",
+  "bugs": {
+    "url": "https://github.com/apophisa666/apophisa666.github.io/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apophisa666/apophisa666.github.io.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
