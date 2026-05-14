@@ -1,0 +1,38 @@
+@font-face {
+  font-family: "headline";
+  src: url("assets/fonts/headline.ttf") format("truetype");
+  src: url("assets/fonts/headline.otf") format("opentype");
+}
+@font-face {
+  font-family: "default";
+  src: url("assets/fonts/default.otf") format("opentype");
+}
+
+:root {
+  --primary-bg: white; /* global scope */
+  --primary-fg: black;
+  --raspberry: #870058;
+  --red: #a4303f;
+  --subtle: #ffeccc;
+  --vibrant: #f2d0a4;
+  --green: #c8d6af;
+  --spacer-sm: 10px;
+  --spacer-md: 20px;
+  --spacer-lg: 40px;
+  font-family: "default";
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "default";
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "headline";
+}
