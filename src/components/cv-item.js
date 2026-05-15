@@ -18,6 +18,11 @@ export class PwCCvItemv extends LitElement {
         justify-content: center;
         align-items: center;
       }
+      p,
+      span {
+        text-align: center;
+        font-size: 16pt;
+      }
     `,
   ];
 

@@ -9,6 +9,7 @@ export const headlineStyles = css`
   h6 {
     font-family: "default";
     font-weight: 100;
+    text-align: center;
   }
   h1 {
     font-size: 70px;
